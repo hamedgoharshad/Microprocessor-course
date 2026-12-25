@@ -1,0 +1,17 @@
+# Keil MDK build output
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.lnp
+*.dep
+*.iex
+*.htm
+*.__i
+*.bak
+*.Bak
+# per-user settings
+*.uvguix.*
